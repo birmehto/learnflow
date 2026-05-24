@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_learning_hub">Learning Hub</string>
+    <string name="widget_daily_quote">Daily Quote</string>
+    <string name="widget_learning_hub_desc">Track your progress and current focus.</string>
+    <string name="widget_daily_quote_desc">Daily inspiration for your learning journey.</string>
+</resources>
